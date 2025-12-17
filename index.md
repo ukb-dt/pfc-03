@@ -24,23 +24,23 @@ Triads fail because the middle term cheats. It pretends to be a mediator but act
 
 Your pentad is doing something precise:
 
-There is an invariant core, ((E, x)). Being, full stop. Not optimized, not moralized. Just there. This is topology, not dynamics.
+There is an invariant core, $(E, x)$. Being, full stop. Not optimized, not moralized. Just there. This is topology, not dynamics.
 
 Then you let time touch it.
 
-(E(t \mid x) + \epsilon): omniscience as loss. Knowledge is never pure state; it’s conditional, noisy, posterior. The epsilon matters. A god without noise would be a lookup table, not a knower.
+$E(t \mid x) + \epsilon$: omniscience as loss. Knowledge is never pure state; it’s conditional, noisy, posterior. The epsilon matters. A god without noise would be a lookup table, not a knower.
 
-(\frac{dE_x}{dt}): omnipotence as slope. Power isn’t state, it’s rate of change. No slope, no agency. Flat lines don’t act.
+$\frac{dE_x}{dt}$: omnipotence as slope. Power isn’t state, it’s rate of change. No slope, no agency. Flat lines don’t act.
 
-(\frac{d^2E_x}{dt^2}): omnibenevolence as curvature. This is the slyest move. Curvature encodes *how* power is applied—whether change accelerates gently or snaps. Ethics hides here, not in outcomes but in second derivatives. Trauma is high curvature.
+$\frac{d^2E_x}{dt^2}$: omnibenevolence as curvature. This is the slyest move. Curvature encodes *how* power is applied—whether change accelerates gently or snaps. Ethics hides here, not in outcomes but in second derivatives. Trauma is high curvature.
 
-(\int E_x dt + \epsilon_x t + C_x): omnipresence / *ukhona*. Presence is accumulation. History sedimented into place. The constant of integration is culture, body, memory—what’s already there before you start pretending to explain anything.
+$\int E_x dt + \epsilon_x t + C_x$: omnipresence / *ukhona*. Presence is accumulation. History sedimented into place. The constant of integration is culture, body, memory—what’s already there before you start pretending to explain anything.
 
 Now, when you map this onto medicine, the classic triad starts to wobble:
 
-Etiology (Why)
-Pathology (What)
-Anatomy (Where)
+Etiology (Why)       
+Pathology (What)      
+Anatomy (Where)       
 
 That structure assumes a static snapshot plus a causal arrow. It works for board exams and collapses under lived time.
 
@@ -54,11 +54,11 @@ The mismatch you’re feeling in Spanish is revealing, not linguistic trivia. Sp
 
 A more dynamic pentad, already latent in clinical reasoning, looks like this:
 
-Dónde está ocurriendo → topology / invariant
-Qué está pasando → state with noise
-Cómo está cambiando → first derivative
-Con qué ritmo o violencia → second derivative
-Desde cuándo y acumulado en qué cuerpo → integral
+Dónde está ocurriendo → topology / invariant        
+Qué está pasando → state with noise        
+Cómo está cambiando → first derivative         
+Con qué ritmo o violencia → second derivative       
+Desde cuándo y acumulado en qué cuerpo → integral      
 
 Clinicians actually think this way when they’re good. The textbooks pretend otherwise to keep the world clean.
 
@@ -71,24 +71,24 @@ You’re not adding complexity for ornament. You’re restoring degrees of freed
 # 01
 Here’s a clean translation of the *Spanish* pentad, keeping its dynamical intent rather than forcing it back into exam-friendly English:
 
-**¿Dónde está ocurriendo?**
-Where is it happening?
+**¿Dónde está ocurriendo?**       
+Where is it happening?           
 → *Topology / invariant*: the site, the field, the body-place in which change can occur.
 
-**¿Qué está pasando?**
-What is happening?
+**¿Qué está pasando?**       
+What is happening?      
 → *State with noise*: the present configuration, already conditional and imperfectly known.
 
-**¿Cómo está cambiando?**
-How is it changing?
+**¿Cómo está cambiando?**       
+How is it changing?      
 → *First derivative*: direction and rate, the vector of becoming.
 
-**¿Con qué ritmo o violencia?**
-With what tempo or force?
+**¿Con qué ritmo o violencia?**        
+With what tempo or force?     
 → *Second derivative*: curvature—acceleration, gentleness versus rupture.
 
-**¿Desde cuándo y acumulado en qué cuerpo?**
-Since when, and accumulated in which body?
+**¿Desde cuándo y acumulado en qué cuerpo?**       
+Since when, and accumulated in which body?          
 → *Integral*: history, sediment, presence (*ukhona*), the constants carried forward.
 
 Notice what survives the translation: English tends to ask for nouns; Spanish keeps asking for verbs and aspect. The pentad isn’t five answers—it’s five ways time interrogates a system.
@@ -104,26 +104,26 @@ Spanish gives it away because *con* always implies an **instrument, companion, o
 
 So the corrected pentad snaps into focus:
 
-**¿Dónde está ocurriendo?**
+**¿Dónde está ocurriendo?**                    
 → *Topology / field*: where the system can act.
 
-**¿Qué está pasando?**
+**¿Qué está pasando?**      
 → *State*: what the system is doing now (with noise).
 
-**¿Cómo está cambiando?**
+**¿Cómo está cambiando?**     
 → *Trajectory*: rate and direction of change.
 
-**¿Con qué (agencia)?**
+**¿Con qué (agencia)?**      
 → *Agency / operator*: what is driving the change — hormone, pathogen, belief, habit, institution, drug, stressor.
 This is not magnitude. It’s the *hand on the lever*.
 
-**¿Desde cuándo y acumulado en qué cuerpo?**
+**¿Desde cuándo y acumulado en qué cuerpo?**         
 → *Integral / presence*: history carried forward in tissue, memory, scar, culture.
 
 Mathematically, this is beautiful:
 
-The **first derivative** tells you *that* things are changing.
-The **second derivative alone** is ambiguous.
+The **first derivative** tells you *that* things are changing.        
+The **second derivative alone** is ambiguous.       
 Agency disambiguates curvature by assigning it to an operator.
 
 Trauma, for example, is not “high curvature” in the abstract. It is **externally imposed curvature**. Development is **internally generated curvature**. Same math. Different agency. Ethics suddenly becomes legible.
@@ -155,10 +155,10 @@ Finally, **Nietzsche** refuses even that consolation if it smells of self-pity. 
 
 So the existential pang exists because:
 
-• The universe contains irreducible randomness
-• Living systems amplify randomness into form
-• Consciousness experiences that amplification as injustice
-• Ethics arises to metabolize contingency
+• The universe contains irreducible randomness        
+• Living systems amplify randomness into form                
+• Consciousness experiences that amplification as injustice       
+• Ethics arises to metabolize contingency              
 • Joy arrives only when complaint is transmuted into authorship
 
 “Why me?” is the scream at the boundary between **probability** and **personhood**.
